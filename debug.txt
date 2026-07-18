@@ -1,0 +1,22 @@
+Reading new State from the Server - current state is 0-Test reset
+State change: client received and changed State to 9-PARAM_EXCHANGE - Client to Server Parameters Exchange
+send_parameters:
+{
+	"tcp":	true,
+	"omit":	0,
+	"time":	1,
+	"num":	0,
+	"blockcount":	0,
+	"parallel":	1,
+	"len":	131072,
+	"pacing_timer":	1000,
+	"client_version":	"3.21+"
+}
+Connecting to host 127.0.0.1, port 5218
+Reading new State from the Server - current state is 9-PARAM_EXCHANGE - Client to Server Parameters Exchange
+State change: client received and changed State to 10-CREATE_STREAMS
+SNDBUF is 65536, expecting 0
+RCVBUF is 65536, expecting 0
+All threads stopped
+State change: State set to 16-IPERF_DONE (from 10-CREATE_STREAMS)
+iperf3: error - unable to connect stream: Bad file descriptor

@@ -1,0 +1,11 @@
+Connecting to host 127.0.0.1, port 5291
+Reverse mode, remote host 127.0.0.1 is sending
+[316] local 127.0.0.1 port 49459 connected to 127.0.0.1 port 5291
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[316]   0.00-1.01   sec  24.0 MBytes   200 Mbits/sec  0.026 ms  0/385 (0%)  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[316]   0.00-1.01   sec  24.0 MBytes   200 Mbits/sec  0.000 ms  0/385 (0%)  sender
+[316]   0.00-1.01   sec  24.0 MBytes   200 Mbits/sec  0.026 ms  0/385 (0%)  receiver
+
+iperf Done.
